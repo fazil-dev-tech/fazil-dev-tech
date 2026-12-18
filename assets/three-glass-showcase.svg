@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 225" width="100%" role="img" aria-label="Three.js &amp; Light Pink Glassmorphism Engineering Architecture">
+  <defs>
+    <linearGradient id="bgSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF5F8"/>
+      <stop offset="50%" stop-color="#FCE7F3"/>
+      <stop offset="100%" stop-color="#FDF2F8"/>
+    </linearGradient>
+    <linearGradient id="cardGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#FFF1F5" stop-opacity="0.52"/>
+    </linearGradient>
+    <filter id="dropRose" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#EC4899" flood-opacity="0.13"/>
+    </filter>
+    <style>
+      .sans { font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; }
+      .mono { font-family: 'Cascadia Code', Consolas, ui-monospace, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="225" rx="22" fill="url(#bgSoft)" stroke="#FBCFE8" stroke-width="1.2"/>
+
+  <!-- Card 1: 3D Orbital Neural Mesh -->
+  <g filter="url(#dropRose)">
+    <rect x="24" y="20" width="368" height="185" rx="18" fill="url(#cardGlass)" stroke="#FFFFFF" stroke-width="1.5"/>
+  </g>
+  <rect x="24" y="20" width="368" height="185" rx="18" fill="none" stroke="#F472B6" stroke-opacity="0.28" stroke-width="1"/>
+  <g>
+    <ellipse cx="208" cy="86" rx="54" ry="20" fill="none" stroke="#EC4899" stroke-opacity="0.6" stroke-width="1.4" transform="rotate(-18 208 86)"/>
+    <ellipse cx="208" cy="86" rx="54" ry="20" fill="none" stroke="#C084FC" stroke-opacity="0.55" stroke-width="1.4" transform="rotate(22 208 86)"/>
+    <ellipse cx="208" cy="86" rx="24" ry="50" fill="none" stroke="#FB7185" stroke-opacity="0.45" stroke-width="1.2"/>
+    <circle cx="208" cy="86" r="14" fill="#FCE7F3" stroke="#EC4899" stroke-width="1.8">
+      <animate attributeName="r" values="13;16;13" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="208" cy="86" r="5" fill="#BE185D"/>
+    <circle cx="160" cy="70" r="4" fill="#EC4899"><animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="256" cy="100" r="4" fill="#A855F7"><animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="208" y="156" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#BE185D">MULTI-AGENT ORCHESTRATION</text>
+  <text x="208" y="180" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#4A044E">DAG Pipelines · Research · Synthesis</text>
+
+  <!-- Card 2: 3D Isometric Crystal Cubes -->
+  <g filter="url(#dropRose)">
+    <rect x="416" y="20" width="368" height="185" rx="18" fill="url(#cardGlass)" stroke="#FFFFFF" stroke-width="1.5"/>
+  </g>
+  <rect x="416" y="20" width="368" height="185" rx="18" fill="none" stroke="#F472B6" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(0, -34)">
+    <animateTransform attributeName="transform" type="translate" values="0,-38;0,-28;0,-38" dur="4.2s" repeatCount="indefinite"/>
+    <polygon points="560,124 579.052,135.0 560,146 540.948,135.0" fill="#FFF5F8" fill-opacity="0.78" stroke="#EC4899" stroke-opacity="0.55" stroke-width="1.1"/><polygon points="540.948,135.0 560,146 560,168 540.948,157.0" fill="#F9A8D4" fill-opacity="0.64" stroke="#EC4899" stroke-opacity="0.5" stroke-width="1.1"/><polygon points="560,146 579.052,135.0 579.052,157.0 560,168" fill="#F472B6" fill-opacity="0.54" stroke="#EC4899" stroke-opacity="0.5" stroke-width="1.1"/>
+    <polygon points="630,124 649.052,135.0 630,146 610.948,135.0" fill="#FFF5F8" fill-opacity="0.78" stroke="#EC4899" stroke-opacity="0.55" stroke-width="1.1"/><polygon points="610.948,135.0 630,146 630,168 610.948,157.0" fill="#FBCFE8" fill-opacity="0.64" stroke="#EC4899" stroke-opacity="0.5" stroke-width="1.1"/><polygon points="630,146 649.052,135.0 649.052,157.0 630,168" fill="#EC4899" fill-opacity="0.54" stroke="#EC4899" stroke-opacity="0.5" stroke-width="1.1"/>
+    <polygon points="595,90 619.248,104.0 595,118 570.752,104.0" fill="#FFFFFF" fill-opacity="0.78" stroke="#EC4899" stroke-opacity="0.55" stroke-width="1.1"/><polygon points="570.752,104.0 595,118 595,146 570.752,132.0" fill="#FBCFE8" fill-opacity="0.64" stroke="#EC4899" stroke-opacity="0.5" stroke-width="1.1"/><polygon points="595,118 619.248,104.0 619.248,132.0 595,146" fill="#F9A8D4" fill-opacity="0.54" stroke="#EC4899" stroke-opacity="0.5" stroke-width="1.1"/>
+  </g>
+  <text x="600" y="156" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#BE185D">THREE.JS &amp; LIQUID GLASS UI</text>
+  <text x="600" y="180" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#4A044E">Interactive 3D Scenes · Frosted Layers</text>
+
+  <!-- Card 3: 3D Crystal Shield & Telemetry -->
+  <g filter="url(#dropRose)">
+    <rect x="808" y="20" width="368" height="185" rx="18" fill="url(#cardGlass)" stroke="#FFFFFF" stroke-width="1.5"/>
+  </g>
+  <rect x="808" y="20" width="368" height="185" rx="18" fill="none" stroke="#F472B6" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(992, 82)">
+    <polygon points="0,-42 36,-24 28,22 0,44 -28,22 -36,-24" fill="#FFFFFF" fill-opacity="0.72" stroke="#EC4899" stroke-width="1.6"/>
+    <polygon points="0,-42 36,-24 0,44" fill="#FBCFE8" fill-opacity="0.45"/>
+    <polygon points="0,-24 20,-13 15,12 0,25 -15,12 -20,-13" fill="#F472B6" fill-opacity="0.28" stroke="#BE185D" stroke-width="1.2">
+      <animate attributeName="fill-opacity" values="0.2;0.48;0.2" dur="3s" repeatCount="indefinite"/>
+    </polygon>
+    <circle cx="0" cy="0" r="4.5" fill="#BE185D"/>
+  </g>
+  <text x="992" y="156" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#BE185D">ZERO-TRUST &amp; EXTENSION ENGINE</text>
+  <text x="992" y="180" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#4A044E">Chrome MV3 · Supabase RLS · Edge</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="100%" role="img" aria-label="Animated Light Pink Glassmorphism Flow Divider">
+  <defs>
+    <linearGradient id="divBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF5F8" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#FCE7F3" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFF5F8" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="waveStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBCFE8" stop-opacity="0.1"/>
+      <stop offset="30%" stop-color="#EC4899" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#F43F5E" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#D946EF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FBCFE8" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect x="40" y="16" width="1120" height="40" rx="20" fill="url(#divBg)" stroke="#FFFFFF" stroke-width="1.2"/>
+  <path d="M 60,36 C 240,14 420,58 600,36 C 780,14 960,58 1140,36" fill="none" stroke="url(#waveStroke)" stroke-width="2.2">
+    <animate attributeName="d"
+      values="M 60,36 C 240,14 420,58 600,36 C 780,14 960,58 1140,36;
+              M 60,36 C 240,58 420,14 600,36 C 780,58 960,14 1140,36;
+              M 60,36 C 240,14 420,58 600,36 C 780,14 960,58 1140,36"
+      dur="5.5s" repeatCount="indefinite"/>
+  </path>
+  <path d="M 60,36 C 240,54 420,18 600,36 C 780,54 960,18 1140,36" fill="none" stroke="#F472B6" stroke-opacity="0.45" stroke-width="1.4">
+    <animate attributeName="d"
+      values="M 60,36 C 240,54 420,18 600,36 C 780,54 960,18 1140,36;
+              M 60,36 C 240,18 420,54 600,36 C 780,18 960,54 1140,36;
+              M 60,36 C 240,54 420,18 600,36 C 780,54 960,18 1140,36"
+      dur="4.2s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="600" cy="36" r="5" fill="#EC4899">
+    <animate attributeName="cx" values="180;1020;180" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="600" cy="36" r="3.5" fill="#FFFFFF" stroke="#DB2777" stroke-width="1.5">
+    <animate attributeName="cx" values="1020;180;1020" dur="6s" repeatCount="indefinite"/>
+  </circle>
+</svg>
